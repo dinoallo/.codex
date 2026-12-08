@@ -68,3 +68,10 @@ repo = "cloudflare/security-audit-skill"
 path = "skills/security-audit"
 ref = "main"
 dest = "skills/security-audit"
+
+[[skill]]
+name = "sagax"
+repo = "dinoallo/sagax"
+path = "skills/sagax"
+ref = "main"
+dest = "skills/sagax"

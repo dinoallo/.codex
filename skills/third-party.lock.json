@@ -37,6 +37,12 @@
       "ref": "main",
       "commit": "0a2c3202cb3d71c6d5f914e6fcc13fa6a30037cd"
     },
+    "sagax": {
+      "repo": "dinoallo/sagax",
+      "path": "skills/sagax",
+      "ref": "main",
+      "commit": "558d8bd67a08b14a4c8f464a7c701b2650293782"
+    },
     "security-audit": {
       "repo": "cloudflare/security-audit-skill",
       "path": "skills/security-audit",
