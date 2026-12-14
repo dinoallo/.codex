@@ -40,8 +40,8 @@
     "sagax": {
       "repo": "dinoallo/sagax",
       "path": "skills/sagax",
-      "ref": "v0.2.0",
-      "commit": "42bf70df08d36d01728ebdca1ff734633085d177"
+      "ref": "v0.3.0",
+      "commit": "ec380b0c44a5b064265b0736a03e1cfdbc4fada4"
     },
     "security-audit": {
       "repo": "cloudflare/security-audit-skill",
